@@ -1,0 +1,22 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #0d1b2a;
+  color: #f0f4f8;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
